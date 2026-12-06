@@ -1,0 +1,12 @@
+:root {
+  /* Candidate only — do not integrate into Atelier without Owner approval. */
+  --typo-ui: 'Instrument Sans Variable', 'Noto Sans SC Variable', sans-serif;
+  --typo-prose: 'IBM Plex Serif Phase II', 'Source Han Serif SC Phase II', serif;
+  --typo-cjk: 'Source Han Sans SC Phase II', 'Noto Sans SC Variable', sans-serif;
+  --typo-mono: 'JetBrains Mono Variable', monospace;
+  --typo-body-size: 16px;
+  --typo-body-weight: 450;
+  --typo-body-leading: 1.66;
+  --typo-cjk-leading: 1.78;
+  --typo-ui-tracking: -0.006em;
+}
