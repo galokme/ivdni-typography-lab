@@ -1,8 +1,18 @@
-# IVDNI Atelier — TYPO-003 最终字体校准
+# IVDNI Typography Lab · 研究已完成
 
-[最终报告](FINAL-CALIBRATION.md) · [20 张截图与实绘清单](evidence/typo-003/README.md) · [独立运行](START-HERE.md) · [生产候选](distribution/manifest.json)
+Owner 已选定 **System B** 为生产候选：Instrument Sans（UI）、Spectral（正文）、Noto Sans SC（中文）、JetBrains Mono（代码）；Noto Serif SC 仅用于可选中文编辑正文。PR #1 送审，不代表已合并、部署或改动 Atelier。
 
-本分支用于 Owner 审阅；下方为阶段 001/002 的历史文档。
+**交给 Atelier：** [集成指南](distribution/system-b/HANDOFF.md) · [主包 ZIP](distribution/system-b/ivdni-system-b-core.zip) · [可选衬线 ZIP](distribution/system-b/ivdni-system-b-editorial-addon.zip) · [归档 SHA-256](distribution/system-b/SHA256SUMS.txt)。
+
+| 研究阶段 | 状态 | 归档内容 |
+|---|---|---|
+| TYPO-001 | 已完成 | 独立实验室与初版交互样张 |
+| TYPO-002 | 已完成 | 字体工程、原件与候选对照 |
+| TYPO-003 | 已完成，独立评审通过 | 最终校准、逐图证据与 System B 交接 |
+
+[最终校准报告](FINAL-CALIBRATION.md) · [二十格实绘证据](evidence/typo-003/README.md) · [研究实验室运行说明](START-HERE.md)。替代系统与历史推荐仍可复查，均不随 B 的生产包交付。
+
+以下为早期阶段的历史文档。
 
 ---
 

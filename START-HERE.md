@@ -1,5 +1,8 @@
 # TYPO-003 字体校准实验室
 
+> 关闭记录：TYPO-001、002、003 研究已完成。Owner 已选定 System B；以下保留评审时点的记录。生产交接以 [System B 集成指南](distribution/system-b/HANDOFF.md) 为准。
+
+
 当前阶段只用于 Owner 审阅，没有合并或部署。推荐从[最终报告](FINAL-CALIBRATION.md)及[二十格截图与实绘证据](evidence/typo-003/README.md)开始。主入口是最终的 A–E；旧六组预设可在 `/legacy.html?preset=E` 或 `F` 复核。仓库根目录的 `phase2-research.md` 与 `recommended-tokens.*` 是历史材料，不代表最终候选。
 
 ## 独立运行

@@ -1,0 +1,2 @@
+098a49d5d34812fc13c728f92492526885711079d0629e986fb84e5e51dad8c0  ivdni-system-b-core.zip
+3896243d1d615c4311730715f74e1ac941bcd52188f544c9cb1a17acb330ba0f  ivdni-system-b-editorial-addon.zip

@@ -1,5 +1,8 @@
 # TYPO-003｜最终字体校准
 
+> 关闭记录：TYPO-001、002、003 研究已完成。Owner 已选定 System B；以下保留评审时点的记录。生产交接以 [System B 集成指南](distribution/system-b/HANDOFF.md) 为准。
+
+
 **建议 Owner 先看 [A](evidence/typo-003/A-light-320.png) 和 [B](evidence/typo-003/B-light-320.png)。** 它们只换 UI 字族，正文、中文、代码和样张条件都不动。在这段 Agent 回复里，两者在 320px 下都是中文 5 行、英文 5 行；放宽到 480px 后都是 3 行、3 行。两者都有实际的 Spectral 斜体。若希望沿用基线，保留 A；若更喜欢 Instrument 的菜单、状态字和控件，B 是改动最少的候选。数据不足以替 Owner 决定这两种字形哪种更好看。
 
 基线：`4aefa0def76f19996101c162eefff85ecaee2dc4`。本报告中的 A–E 仅指 TYPO-003，不是 TYPO-002 的同名字母。完整[二十格原图与逐图证据](evidence/typo-003/README.md)。
