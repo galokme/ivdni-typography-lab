@@ -7,7 +7,10 @@
     "dev": "vite --host 127.0.0.1 --port 5174",
     "build": "tsc --noEmit && vite build",
     "start": "vite preview --host 127.0.0.1 --port 4174",
-    "inspect:fonts": "node scripts/inspect-fonts.mjs"
+    "inspect:fonts": "node scripts/inspect-fonts.mjs",
+    "calibrate": "node scripts/capture.mjs",
+    "catalog": "node scripts/catalog.mjs",
+    "tokens": "node scripts/tokens.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.5.1",
@@ -21,6 +24,7 @@
   "devDependencies": {
     "@types/fontkit": "^2.0.9",
     "@types/react": "^19.3.3",
-    "@types/react-dom": "^19.3.0"
+    "@types/react-dom": "^19.3.0",
+    "playwright-core": "^1.65.2"
   }
 }
