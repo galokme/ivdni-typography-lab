@@ -1,3 +1,11 @@
+# IVDNI Atelier — TYPO-003 最终字体校准
+
+[最终报告](FINAL-CALIBRATION.md) · [20 张截图与实绘清单](evidence/typo-003/README.md) · [独立运行](START-HERE.md) · [生产候选](distribution/manifest.json)
+
+本分支用于 Owner 审阅；下方为阶段 001/002 的历史文档。
+
+---
+
 # IVDNI Atelier — Typography Selection Lab
 
 Independent local comparison environment for `TYPO-001`. This folder is intentionally separate from `D:\IVDNI-DESKTOP-LAB` and does not modify Atelier.

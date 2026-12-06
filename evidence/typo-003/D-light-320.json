@@ -1,0 +1,910 @@
+{
+  "id": "D-light-320",
+  "baseline": "4aefa0def76f19996101c162eefff85ecaee2dc4",
+  "configuration": {
+    "name": "Instrument / Plex",
+    "ui": "Instrument Sans Variable",
+    "prose": "IBM Plex Serif Phase II",
+    "cjk": "Source Han Sans SC Phase II",
+    "mono": "JetBrains Mono Variable",
+    "optionalSerif": "Source Han Serif SC Phase II"
+  },
+  "system": "D",
+  "theme": "light",
+  "width": 320,
+  "optionalCjkSerif": false,
+  "viewport": {
+    "width": 1440,
+    "height": 1420
+  },
+  "dpr": 1,
+  "locale": "zh-CN",
+  "browser": "158.0.8127.108",
+  "platform": "win32 10.0.26340",
+  "cache": "new context; cache disabled; loopback Vite preview; no throttling",
+  "fontMethod": "CSS.getPlatformFontsForNode",
+  "contentSHA256": "8175dd0a8a33f4fd1d833470a0a7bb8a9b32cc70bd600572189edb51b0488025",
+  "pngSHA256": "94f0dc242ef76a738ca52ab0ac29b330c4e9a4abdb1050cd7d5af92d11ea2676",
+  "fontBodyBytes": 16669728,
+  "fontRequestSpanMs": 130.5,
+  "faceMatches": {
+    "strong": {
+      "requestedWeight": "600",
+      "requestedStyle": "normal",
+      "synthetic": "disabled by font-synthesis:none; unmatched requests resolve to a real nearest face",
+      "faces": [
+        {
+          "postscript": "IBMPlexSerif-Regular",
+          "association": "loaded binary candidates matched by PostScript or variable family; shards may share internal names",
+          "files": [
+            {
+              "path": "public/fonts/phase2/ibm-plex-serif/IBMPlexSerif-Regular.woff2",
+              "subfamily": "Regular",
+              "axes": {},
+              "italicAngle": 0
+            }
+          ],
+          "realItalic": false,
+          "realRequestedWeight": false
+        }
+      ]
+    },
+    "italic": {
+      "requestedWeight": "400",
+      "requestedStyle": "italic",
+      "synthetic": "disabled by font-synthesis:none; unmatched requests resolve to a real nearest face",
+      "faces": [
+        {
+          "postscript": "IBMPlexSerif-Regular",
+          "association": "loaded binary candidates matched by PostScript or variable family; shards may share internal names",
+          "files": [
+            {
+              "path": "public/fonts/phase2/ibm-plex-serif/IBMPlexSerif-Regular.woff2",
+              "subfamily": "Regular",
+              "axes": {},
+              "italicAngle": 0
+            }
+          ],
+          "realItalic": false,
+          "realRequestedWeight": true
+        }
+      ]
+    }
+  },
+  "proofs": {
+    "agent-zh": {
+      "text": "我把两段文字放回同一份阅读笔记。第一遍只看断行：句子在窄栏里是否仍能一口气读完？第二遍才看数字，特别是括号前的空隙，以及中文逗号与英文版本号相邻时的位置。",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 77
+        }
+      ]
+    },
+    "agent-en": {
+      "text": "Read the paragraph once at its natural pace. Then follow the revision into the table: a narrow column should change where a sentence wraps, not which words belong together.",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "IBM Plex Serif",
+          "postScriptName": "IBMPlexSerif-Regular",
+          "isCustomFont": true,
+          "glyphCount": 167
+        }
+      ]
+    },
+    "event": {
+      "text": "note.compare 校对",
+      "familyStack": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 13
+        },
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 2
+        }
+      ]
+    },
+    "error": {
+      "text": "示例错误：批注未同步。请保留草稿。",
+      "familyStack": "\"Instrument Sans Variable\", \"Source Han Sans SC Phase II\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 17
+        }
+      ]
+    },
+    "heading": {
+      "text": "行间的尺度",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    "subtitle": {
+      "text": "Notes on a measured page",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "IBM Plex Serif",
+          "postScriptName": "IBMPlexSerif-Regular",
+          "isCustomFont": true,
+          "glyphCount": 24
+        }
+      ]
+    },
+    "mixed": {
+      "text": "阅读时，注意 revision 2.10 两侧的节奏。保留原文的中英文标点：全角（注）与半角 (note) 不是同一个符号。在改动任何 token 前，先确认同一段话在窄栏和宽栏中的停顿。",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "IBM Plex Serif",
+          "postScriptName": "IBMPlexSerif-Regular",
+          "isCustomFont": true,
+          "glyphCount": 30
+        },
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 64
+        }
+      ]
+    },
+    "italic": {
+      "text": "A margin is part of the sentence.",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "italic",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "IBM Plex Serif",
+          "postScriptName": "IBMPlexSerif-Regular",
+          "isCustomFont": true,
+          "glyphCount": 33
+        }
+      ]
+    },
+    "math": {
+      "text": "Δx = Σ(xᵢ − μ) / n",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 1
+        },
+        {
+          "familyName": "IBM Plex Serif",
+          "postScriptName": "IBMPlexSerif-Regular",
+          "isCustomFont": true,
+          "glyphCount": 17
+        }
+      ]
+    },
+    "code": {
+      "text": "const note = \"校样\";\n- const width = 320;\n+ const width = 480;",
+      "familyStack": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 56
+        },
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 2
+        }
+      ]
+    },
+    "digits": {
+      "text": "003.40",
+      "familyStack": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 6
+        }
+      ]
+    },
+    "ui-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"Instrument Sans Variable\", \"Source Han Sans SC Phase II\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Instrument Sans",
+          "postScriptName": "Instrument-Sans",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "ui-han": {
+      "text": "中文校样",
+      "familyStack": "\"Instrument Sans Variable\", \"Source Han Sans SC Phase II\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "prose-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "IBM Plex Serif",
+          "postScriptName": "IBMPlexSerif-Regular",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "prose-han": {
+      "text": "中文校样",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "mono-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "mono-han": {
+      "text": "中文校样",
+      "familyStack": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "chinese-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"Source Han Sans SC Phase II\", \"Instrument Sans Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "chinese-han": {
+      "text": "中文校样",
+      "familyStack": "\"Source Han Sans SC Phase II\", \"Instrument Sans Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Source Han Sans SC",
+          "postScriptName": "SourceHanSansSC-Regular",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "strong": {
+      "text": "Revision 600",
+      "familyStack": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", serif",
+      "requestedWeight": "600",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "IBM Plex Serif",
+          "postScriptName": "IBMPlexSerif-Regular",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    }
+  },
+  "measured": {
+    "fontSetStatus": "loaded",
+    "stylesheets": [
+      {
+        "href": "/assets/phase2-fonts-k_oyb_Xg.css",
+        "attached": true
+      },
+      {
+        "href": "/assets/main-Cje9_NKn.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/schibsted-grotesk/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/instrument-sans/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/spectral/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/newsreader/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/noto-sans-sc/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/noto-serif-sc/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/jetbrains-mono/index.css",
+        "attached": true
+      }
+    ],
+    "agentWidth": 320,
+    "overflow": false,
+    "documentHeight": 1420,
+    "proofBottom": 1204.46875,
+    "inkAt16px": {
+      "ui": {
+        "0": {
+          "advance": 10.656,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 6.256,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 8.72,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 9.184,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.184,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 9.584,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 8.512,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.312,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 9.76,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "x": {
+          "advance": 8.816,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 11.776,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 13,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4.08,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4.08,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 0
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 6.496,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 2
+        },
+        "0123456789": {
+          "advance": 90.416,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      },
+      "prose": {
+        "0": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "1": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "4": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "6": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "7": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "9": {
+          "advance": 9.6,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "x": {
+          "advance": 8.976,
+          "inkAboveBaseline": 8,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 12.592,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 13,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4.288,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 2
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4.288,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 0
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 5.264,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 2
+        },
+        "0123456789": {
+          "advance": 96,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        }
+      },
+      "chinese": {
+        "0": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "1": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "4": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "6": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "7": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "9": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "x": {
+          "advance": 7.968,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 11.648,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 13,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4.448,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4.448,
+          "inkAboveBaseline": 3,
+          "inkBelowBaseline": 0
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 5.408,
+          "inkAboveBaseline": 13,
+          "inkBelowBaseline": 4
+        },
+        "0123456789": {
+          "advance": 88.8,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        }
+      },
+      "mono": {
+        "0": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "x": {
+          "advance": 9.6,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 13,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 9.6,
+          "inkAboveBaseline": 3,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 9.6,
+          "inkAboveBaseline": 3,
+          "inkBelowBaseline": 1
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 9.6,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "0123456789": {
+          "advance": 96,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      }
+    },
+    "lines": {
+      "agent-zh": [
+        "我把两段文字放回同一份阅读笔记。第",
+        "一遍只看断行：句子在窄栏里是否仍能",
+        "一口气读完？第二遍才看数字，特别是",
+        "括号前的空隙，以及中文逗号与英文版",
+        "本号相邻时的位置。"
+      ],
+      "agent-en": [
+        "Read the paragraph once at its ",
+        "natural pace. Then follow the ",
+        "revision into the table: a narrow ",
+        "column should change where a ",
+        "sentence wraps, not which words ",
+        "belong together."
+      ],
+      "mixed": [
+        "阅读时，注意 revision 2.10 两侧的节奏。保留原文的中英文标点：全角（注）与半角 (note) 不是同一个符号。",
+        "在改动任何 token 前，先确认同一段话在窄栏和宽栏中的停顿。"
+      ]
+    },
+    "resources": [
+      {
+        "path": "/fonts/phase2/source-han-sans-sc/SourceHanSansSC-Regular.otf",
+        "startMs": 57.4,
+        "durationMs": 114.4,
+        "endMs": 171.8,
+        "transferBytes": 16530132,
+        "encodedBodyBytes": 16529832
+      },
+      {
+        "path": "/fonts/phase2/ibm-plex-serif/IBMPlexSerif-Regular.woff2",
+        "startMs": 67.1,
+        "durationMs": 7.7,
+        "endMs": 74.8,
+        "transferBytes": 69700,
+        "encodedBodyBytes": 69400
+      },
+      {
+        "path": "/fonts/instrument-sans/files/instrument-sans-latin-wght-normal.woff2",
+        "startMs": 182,
+        "durationMs": 5.3,
+        "endMs": 187.3,
+        "transferBytes": 30392,
+        "encodedBodyBytes": 30092
+      },
+      {
+        "path": "/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+        "startMs": 182.2,
+        "durationMs": 5.7,
+        "endMs": 187.9,
+        "transferBytes": 40704,
+        "encodedBodyBytes": 40404
+      }
+    ]
+  }
+}

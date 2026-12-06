@@ -1,0 +1,903 @@
+{
+  "schemaVersion": 1,
+  "task": "TYPO-002 historical E/F actual-font calibration",
+  "historicalCommit": "4aefa0def76f19996101c162eefff85ecaee2dc4",
+  "capturedAt": "2026-12-06T08:42:36.391Z",
+  "reproduce": "node scripts/legacy-capture.mjs",
+  "preset": "F",
+  "url": "http://127.0.0.1:65050/legacy.html?preset=F",
+  "environment": {
+    "node": "v24.21.0",
+    "chromium": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/158.0.8127.108",
+      "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "jsVersion": "15.8.62.84"
+    },
+    "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "server": "temporary loopback-only Vite development server",
+    "isolatedProfile": true,
+    "coldCache": true,
+    "fontCssDelayMs": 150,
+    "externalRequestsBlocked": true
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 1200,
+    "deviceScaleFactor": 1,
+    "mobile": false
+  },
+  "contentSize": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 1876
+  },
+  "screenshot": {
+    "file": "screenshots/preset-F.png",
+    "bytes": 161678,
+    "sha256": "a8a1b3266b0fed1c29ea1b54ebf311d2040acc8f329fb0e7b72b44c41d8d1304",
+    "width": 1440,
+    "height": 1200
+  },
+  "sourceFiles": [
+    {
+      "file": "legacy.html",
+      "sha256": "e1962b02168cdf84bb4b9349f776f39ec77e819ba1b03e52ac09f598ef90c76e"
+    },
+    {
+      "file": "src/legacy.tsx",
+      "sha256": "031b723bee0f88f5b4ffb88fc97f6db7f8fb34e3a91817862791a873aac1c86b"
+    },
+    {
+      "file": "src/styles.css",
+      "sha256": "f0cdf210b63a954b4e8444bc6cc71333ff143547884805d87c96ebdc610360b5"
+    },
+    {
+      "file": "src/phase2-fonts.css",
+      "sha256": "abba3f05fad3350b3264a5715353422fab07652c3adeec876de121533ad97822"
+    },
+    {
+      "file": "scripts/legacy-capture.mjs",
+      "sha256": "81c2f8fec861b006b628495dfb178b11f1c8a370af93b430a56d1c34ae9385f0"
+    }
+  ],
+  "readiness": {
+    "ready": "true",
+    "documentFontsStatus": "loaded",
+    "familyStatus": {
+      "prose:IBM Plex Serif": "loaded",
+      "prose:Geist Serif": "loaded",
+      "chinese:Source Han Sans SC": "loaded",
+      "ui:Instrument Sans": "loaded",
+      "ui:Inter": "loaded",
+      "ui:Schibsted Grotesk": "loaded",
+      "ui:IBM Plex Sans": "loaded",
+      "prose:IBM Plex Sans": "loaded",
+      "ui:Geist Sans": "loaded",
+      "prose:Source Serif 4": "loaded",
+      "prose:Spectral": "loaded",
+      "prose:Newsreader": "loaded",
+      "chinese:Noto Sans SC": "loaded",
+      "chinese:Noto Serif SC": "loaded",
+      "mono:JetBrains Mono": "loaded",
+      "mono:Geist Mono": "loaded",
+      "chinese:IBM Plex Sans SC": "loaded",
+      "chinese:Source Han Serif SC": "loaded",
+      "chinese:LXGW WenKai": "loaded"
+    },
+    "fontCssFiles": [
+      "/fonts/inter/index.css",
+      "/fonts/instrument-sans/index.css",
+      "/fonts/schibsted-grotesk/index.css",
+      "/fonts/ibm-plex-sans/index.css",
+      "/fonts/source-serif-4/index.css",
+      "/fonts/spectral/index.css",
+      "/fonts/newsreader/index.css",
+      "/fonts/noto-sans-sc/index.css",
+      "/fonts/noto-serif-sc/index.css",
+      "/fonts/jetbrains-mono/index.css"
+    ]
+  },
+  "configuration": {
+    "controls": [
+      {
+        "label": "UI font",
+        "value": "Instrument Sans"
+      },
+      {
+        "label": "Prose font",
+        "value": "IBM Plex Serif"
+      },
+      {
+        "label": "Chinese font",
+        "value": "Source Han Sans SC"
+      },
+      {
+        "label": "Monospace",
+        "value": "JetBrains Mono"
+      }
+    ],
+    "ranges": [
+      {
+        "label": "Size",
+        "value": "16"
+      },
+      {
+        "label": "Weight",
+        "value": "450"
+      },
+      {
+        "label": "Leading",
+        "value": "1.66"
+      },
+      {
+        "label": "Tracking",
+        "value": "-0.006"
+      }
+    ],
+    "paneWidth": 400,
+    "fallbackStacks": {
+      "--ui": "'Instrument Sans Variable', 'Source Han Sans SC Phase II', 'Noto Sans SC Variable', 'Microsoft YaHei', system-ui, sans-serif",
+      "--prose": "'IBM Plex Serif Phase II', 'Source Han Sans SC Phase II', 'Noto Serif SC Variable', 'SimSun', Georgia, serif",
+      "--cjk": "'Source Han Sans SC Phase II', 'Noto Sans SC Variable', 'Microsoft YaHei', sans-serif",
+      "--mono": "'JetBrains Mono Variable', 'Source Han Sans SC Phase II', 'Noto Sans SC Variable', 'Microsoft YaHei', ui-monospace, Consolas, monospace"
+    }
+  },
+  "inventory": {
+    "href": "/?inventory=1",
+    "hardcodedInventoryPresent": false
+  },
+  "table": {
+    "exampleLabel": "Example values only · 示例数值，非实测覆盖率",
+    "coverageNumbersAreMeasurements": false
+  },
+  "verification": {
+    "passed": true,
+    "method": "CDP CSS.getPlatformFontsForNode on the visible real text nodes",
+    "allProbesCustomFonts": true,
+    "probeCount": 23,
+    "expectedRoles": {
+      "ui": "Instrument Sans",
+      "prose": "IBM Plex Serif",
+      "chinese": "Source Han Sans SC",
+      "mono": "JetBrains Mono"
+    },
+    "probes": [
+      {
+        "id": "ui-latin",
+        "text": "Compare the quietest option for a mixed-script workspace.",
+        "fontFamily": "\"Instrument Sans Variable\", \"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", system-ui, sans-serif",
+        "fontWeight": "450",
+        "fontSize": "13px",
+        "lineHeight": "18.85px",
+        "letterSpacing": "normal",
+        "expectedFamily": "Instrument Sans",
+        "actualFonts": [
+          {
+            "familyName": "Instrument Sans",
+            "postScriptName": "Instrument-Sans-Medium",
+            "isCustomFont": true,
+            "glyphCount": 56
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "prose-latin",
+        "text": "The quiet system notices the edge cases before they become noise.",
+        "fontFamily": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "450",
+        "fontSize": "16px",
+        "lineHeight": "26.56px",
+        "letterSpacing": "-0.096px",
+        "expectedFamily": "IBM Plex Serif",
+        "actualFonts": [
+          {
+            "familyName": "IBM Plex Serif",
+            "postScriptName": "IBMPlexSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 64
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "cjk-han",
+        "text": "一个好的 ",
+        "fontFamily": "\"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", sans-serif",
+        "fontWeight": "450",
+        "fontSize": "16px",
+        "lineHeight": "26.56px",
+        "letterSpacing": "-0.096px",
+        "expectedFamily": "Source Han Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Source Han Sans SC",
+            "postScriptName": "SourceHanSansSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "cjk-latin",
+        "text": "Agent",
+        "fontFamily": "\"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", sans-serif",
+        "fontWeight": "450",
+        "fontSize": "16px",
+        "lineHeight": "26.56px",
+        "letterSpacing": "-0.096px",
+        "expectedFamily": "Source Han Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Source Han Sans SC",
+            "postScriptName": "SourceHanSansSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "cjk-rest",
+        "text": " 不只是回答问题，也要让复杂的过程保持清晰。",
+        "fontFamily": "\"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", sans-serif",
+        "fontWeight": "450",
+        "fontSize": "16px",
+        "lineHeight": "26.56px",
+        "letterSpacing": "-0.096px",
+        "expectedFamily": "Source Han Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Source Han Sans SC",
+            "postScriptName": "SourceHanSansSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 22
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "mixed-han",
+        "text": "把工具链拆成可见的 ",
+        "fontFamily": "\"Instrument Sans Variable\", \"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", system-ui, sans-serif",
+        "fontWeight": "450",
+        "fontSize": "16px",
+        "lineHeight": "26.56px",
+        "letterSpacing": "-0.096px",
+        "expectedFamily": "Source Han Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Instrument Sans",
+            "postScriptName": "Instrument-Sans-Medium",
+            "isCustomFont": true,
+            "glyphCount": 1
+          },
+          {
+            "familyName": "Source Han Sans SC",
+            "postScriptName": "SourceHanSansSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 9
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "mixed-latin",
+        "text": "steps",
+        "fontFamily": "\"Instrument Sans Variable\", \"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", system-ui, sans-serif",
+        "fontWeight": "450",
+        "fontSize": "16px",
+        "lineHeight": "26.56px",
+        "letterSpacing": "-0.096px",
+        "expectedFamily": "Instrument Sans",
+        "actualFonts": [
+          {
+            "familyName": "Instrument Sans",
+            "postScriptName": "Instrument-Sans-Medium",
+            "isCustomFont": true,
+            "glyphCount": 5
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "mixed-rest",
+        "text": "，再让每一步都能被复核。",
+        "fontFamily": "\"Instrument Sans Variable\", \"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", system-ui, sans-serif",
+        "fontWeight": "450",
+        "fontSize": "16px",
+        "lineHeight": "26.56px",
+        "letterSpacing": "-0.096px",
+        "expectedFamily": "Source Han Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Source Han Sans SC",
+            "postScriptName": "SourceHanSansSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 12
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "mono-latin",
+        "text": "font.coverage.check",
+        "fontFamily": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", ui-monospace, Consolas, monospace",
+        "fontWeight": "400",
+        "fontSize": "11px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "JetBrains Mono",
+        "actualFonts": [
+          {
+            "familyName": "JetBrains Mono",
+            "postScriptName": "JetBrains-Mono",
+            "isCustomFont": true,
+            "glyphCount": 19
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "code",
+        "text": "const balance = 0.68;return \"quietly precise\";",
+        "fontFamily": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", ui-monospace, Consolas, monospace",
+        "fontWeight": "400",
+        "fontSize": "12px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "expectedFamily": "JetBrains Mono",
+        "actualFonts": [
+          {
+            "familyName": "JetBrains Mono",
+            "postScriptName": "JetBrains-Mono",
+            "isCustomFont": true,
+            "glyphCount": 14
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "table-han",
+        "text": "中文",
+        "fontFamily": "\"JetBrains Mono Variable\", \"Source Han Sans SC Phase II\", \"Noto Sans SC Variable\", \"Microsoft YaHei\", ui-monospace, Consolas, monospace",
+        "fontWeight": "400",
+        "fontSize": "10px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Source Han Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Source Han Sans SC",
+            "postScriptName": "SourceHanSansSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-A-latin",
+        "text": "Aa",
+        "fontFamily": "\"Source Serif 4 Variable\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Source Serif 4",
+        "actualFonts": [
+          {
+            "familyName": "Source Serif 4",
+            "postScriptName": "Source-Serif-4-14pt",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-A-han",
+        "text": "你好",
+        "fontFamily": "\"Source Serif 4 Variable\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Noto Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Noto Sans SC Thin",
+            "postScriptName": "Noto-Sans-SC-Thin",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-B-latin",
+        "text": "Aa",
+        "fontFamily": "Spectral, \"Noto Serif SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Spectral",
+        "actualFonts": [
+          {
+            "familyName": "Spectral",
+            "postScriptName": "Spectral-Regular",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-B-han",
+        "text": "你好",
+        "fontFamily": "Spectral, \"Noto Serif SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Noto Serif SC",
+        "actualFonts": [
+          {
+            "familyName": "Noto Serif SC ExtraLight",
+            "postScriptName": "Noto-Serif-SC-ExtraLight",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-C-latin",
+        "text": "Aa",
+        "fontFamily": "\"Newsreader Variable\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Newsreader",
+        "actualFonts": [
+          {
+            "familyName": "Newsreader 16pt 16pt",
+            "postScriptName": "Newsreader-16pt-16pt",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-C-han",
+        "text": "你好",
+        "fontFamily": "\"Newsreader Variable\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Noto Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Noto Sans SC Thin",
+            "postScriptName": "Noto-Sans-SC-Thin",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-D-latin",
+        "text": "Aa",
+        "fontFamily": "\"IBM Plex Sans Variable\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "IBM Plex Sans",
+        "actualFonts": [
+          {
+            "familyName": "IBM Plex Sans",
+            "postScriptName": "IBM-Plex-Sans",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-D-han",
+        "text": "你好",
+        "fontFamily": "\"IBM Plex Sans Variable\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Noto Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Noto Sans SC Thin",
+            "postScriptName": "Noto-Sans-SC-Thin",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-E-latin",
+        "text": "Aa",
+        "fontFamily": "\"Geist Serif Phase II\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Geist Serif",
+        "actualFonts": [
+          {
+            "familyName": "Geist Serif",
+            "postScriptName": "GeistSerif",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-E-han",
+        "text": "你好",
+        "fontFamily": "\"Geist Serif Phase II\", \"Noto Sans SC Variable\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Noto Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Noto Sans SC Thin",
+            "postScriptName": "Noto-Sans-SC-Thin",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-F-latin",
+        "text": "Aa",
+        "fontFamily": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "IBM Plex Serif",
+        "actualFonts": [
+          {
+            "familyName": "IBM Plex Serif",
+            "postScriptName": "IBMPlexSerif-Regular",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "card-F-han",
+        "text": "你好",
+        "fontFamily": "\"IBM Plex Serif Phase II\", \"Source Han Sans SC Phase II\", \"Noto Serif SC Variable\", SimSun, Georgia, serif",
+        "fontWeight": "400",
+        "fontSize": "22px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "expectedFamily": "Source Han Sans SC",
+        "actualFonts": [
+          {
+            "familyName": "Source Han Sans SC",
+            "postScriptName": "SourceHanSansSC-Regular",
+            "isCustomFont": true,
+            "glyphCount": 2
+          }
+        ],
+        "verified": true
+      }
+    ]
+  },
+  "localFontAssets": [
+    {
+      "file": "public/fonts/phase2/ibm-plex-serif/IBMPlexSerif-Regular.woff2",
+      "bytes": 69400,
+      "sha256": "024ebce13cec984b46e350dd85fa7c01105c777e116bfe95f097ad7fa93f39f2",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/phase2/geist-serif/GeistSerifVF.woff2",
+      "bytes": 49036,
+      "sha256": "022e59b139ab2ce6962d91fe08539ea9e5f4a734d1bdffbf6fbbb9bc46921e96",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/phase2/source-han-sans-sc/SourceHanSansSC-Regular.otf",
+      "bytes": 16529832,
+      "sha256": "f1d8611151880c6c336aabeac4640ef434fa13cbfbf1ffe82d0a71b2a5637256",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/instrument-sans/files/instrument-sans-latin-wght-normal.woff2",
+      "bytes": 30092,
+      "sha256": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/inter/files/inter-latin-wght-normal.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/schibsted-grotesk/schibsted-grotesk-latin-wght-normal.woff2",
+      "bytes": 46752,
+      "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2",
+      "bytes": 45712,
+      "sha256": "e2291e842cf5af167122a22881a740c7f2dda7716f1e8cd76680264f4a859470",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/phase2/geist/Geist[wght].woff2",
+      "bytes": 69488,
+      "sha256": "3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/source-serif-4/files/source-serif-4-latin-wght-normal.woff2",
+      "bytes": 50824,
+      "sha256": "c1df4596be5029233ed2afbb8b2f6ea20784b3fb1aa5d6b5c6519ccd85eb3dfb",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/spectral/spectral-latin-400-normal.woff2",
+      "bytes": 21696,
+      "sha256": "cf8daee3b83c1e662196c6e34e444bc41344d54bfeb4fb5351e197de6ce94539",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/newsreader/files/newsreader-latin-wght-normal.woff2",
+      "bytes": 58084,
+      "sha256": "62981321d9a3cc7a61a73792729043703fd6112da86e8ec848bb57f088578757",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-87-wght-normal.woff2",
+      "bytes": 8012,
+      "sha256": "0eeffd5daad5c17bba306e06e89e93ac563a497c806c0fa1d4c3a53a8ffa4225",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-90-wght-normal.woff2",
+      "bytes": 9344,
+      "sha256": "83b0a59e0a5e045a44b1819d98795bee83684f746844f6fc4ebf448db3d53d39",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-104-wght-normal.woff2",
+      "bytes": 61588,
+      "sha256": "b0bf80ced89dd61bc3c1427c23203b44413dfef6aafb50da905ab28a7937a923",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-108-wght-normal.woff2",
+      "bytes": 64552,
+      "sha256": "91882203459867be07157e9c8d433372b65cd4ce484fda26b97b05ed2cf6290d",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-109-wght-normal.woff2",
+      "bytes": 60372,
+      "sha256": "a91f8b038e5ce10805a173a293484c8c49552c275cf901cdf21324d6dca3ed17",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-110-wght-normal.woff2",
+      "bytes": 61472,
+      "sha256": "bbca9081655c45233a25c4cca030c47ebcf2e156eeedd48110836658adb31fa0",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-112-wght-normal.woff2",
+      "bytes": 57648,
+      "sha256": "34a4580239eae8dc54b726a1e1e9fec266e74225b112063ed93b412d54b97ccd",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-115-wght-normal.woff2",
+      "bytes": 56508,
+      "sha256": "fb29957c7adccb9a89e34fb28d3d1c7d12bd7401f80c0dba6e1c9e5259cb3262",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-113-wght-normal.woff2",
+      "bytes": 58648,
+      "sha256": "614ab8f616352583f92cc2130fe8812c5aaaa8560b3828de45eefb318be7b503",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-114-wght-normal.woff2",
+      "bytes": 57964,
+      "sha256": "cf7b8344807a316e8db054500a2b44ad9346ffa00763fec203ab5aa1c99ff602",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-117-wght-normal.woff2",
+      "bytes": 52464,
+      "sha256": "d94b5af0c14838af99bf9855f91e851878726558531ddef5bd2100b70dfbe90c",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-118-wght-normal.woff2",
+      "bytes": 46192,
+      "sha256": "76c9ddb85ae4578cccd35ae4f6e6bbffaa2c8c2aec0fea17d3c17c84a3c6f7d1",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-116-wght-normal.woff2",
+      "bytes": 52984,
+      "sha256": "a98dc5a726f82141f74a827c443e120709a12fe737fabacf2530927a275fce0d",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-latin-wght-normal.woff2",
+      "bytes": 25240,
+      "sha256": "c1d919c8701a86ed7f33a8044f7c4e5675db2fce8b754091e97b2c0792f9782c",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-87-wght-normal.woff2",
+      "bytes": 7400,
+      "sha256": "50751cd23b3787eff2af23d3b9676b13cb5263e750a72fd258328f5812520b08",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-sans-sc/files/noto-sans-sc-119-wght-normal.woff2",
+      "bytes": 76800,
+      "sha256": "b3b2374881f4cd93f239820dfd91f0fde8d52f8f92ba2888f7ab9cba21e4d7eb",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-90-wght-normal.woff2",
+      "bytes": 9736,
+      "sha256": "5968dd127304a59f1e2ea36b875f3702dadb0a229bc87a9053727c26807a15dc",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-104-wght-normal.woff2",
+      "bytes": 80996,
+      "sha256": "ebda2b19fc7a325ab200e073d3152ef8761dd2e3fc6f4a36c757792ba393264e",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-108-wght-normal.woff2",
+      "bytes": 83484,
+      "sha256": "4665f9383f65a4fb003c53808f5b91d1e93fcccd3d2d8c799cfda6e3d14656d7",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-109-wght-normal.woff2",
+      "bytes": 79000,
+      "sha256": "16b43b96dc859eaf9b6f2ee884c9976318d6b55720ae72b118f9ec77582361d6",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-110-wght-normal.woff2",
+      "bytes": 79492,
+      "sha256": "3616d3502701dcdf867d0c850ef50cbf19e1613b283a238fe4f8ea0c91908c6d",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-112-wght-normal.woff2",
+      "bytes": 75996,
+      "sha256": "675553f67dda471ccc684b734a07db465fb6bb9ec1ce5a70b6d6b0f9a36a7a26",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-113-wght-normal.woff2",
+      "bytes": 75872,
+      "sha256": "1594e53f4ab5fe067f7ba108b65a71ed07b2fb9da68af01349b4966c871e4d36",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-114-wght-normal.woff2",
+      "bytes": 74744,
+      "sha256": "f402c381cb2eb5c6d1e65a8bae7629b5cb97faaa42759af6874f6d33fcc98273",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-115-wght-normal.woff2",
+      "bytes": 72536,
+      "sha256": "1bd7a4092909a57cf3f2df1f983980fa45d37f0f77b038a31785719fc9580668",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-117-wght-normal.woff2",
+      "bytes": 66576,
+      "sha256": "44c0c56034f2906014cd0082c42cef587cd4e2eb24983aca2a10d9805a0f26f6",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-116-wght-normal.woff2",
+      "bytes": 67284,
+      "sha256": "2392f5989457174e847cc69a4eff0ff80f5ac744b8f1fe29b0b1925299cb0a0e",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-118-wght-normal.woff2",
+      "bytes": 58148,
+      "sha256": "9a03bacc0425e420573fa8ba6b4a1468ebfe8860ef2243e41a646dee45b67b54",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-119-wght-normal.woff2",
+      "bytes": 103768,
+      "sha256": "28858c6c597253c4488e0ce1bddf52d6bb5464ebcf981927ea5c7269b5c1dc17",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/noto-serif-sc/files/noto-serif-sc-latin-wght-normal.woff2",
+      "bytes": 32972,
+      "sha256": "2ac76686e472db28292edcc26bcc201a3b40b08b2615db7e75e03d07ab853017",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+      "bytes": 40404,
+      "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/phase2/geist-mono/GeistMono[wght].woff2",
+      "bytes": 71212,
+      "sha256": "5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/phase2/ibm-plex-sans-sc/IBMPlexSansSC-Regular.woff2",
+      "bytes": 3813972,
+      "sha256": "dc51399ce38f7200806df891476d7216a81c8aede47284e421a54413608c407c",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/phase2/source-han-serif-sc/SourceHanSerifSC-Regular.otf",
+      "bytes": 24543332,
+      "sha256": "78aa7a328fd974df2d688c8a9fd74a33d8334dfa84ab24d9d11efb2ffc464117",
+      "status": 200
+    },
+    {
+      "file": "public/fonts/phase2/lxgw-wenkai/LXGWWenKai-Regular.ttf",
+      "bytes": 25928940,
+      "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+      "status": 200
+    }
+  ],
+  "errors": {
+    "console": [],
+    "exceptions": [],
+    "failedRequests": [],
+    "externalAttempts": [],
+    "interceptionErrors": []
+  },
+  "notes": [
+    "The historical weight control remains 450. Static 400-only fonts and Geist Serif (ELSH axis only) do not gain a real wght axis; Chromium weight matching/synthesis is preserved.",
+    "Table density/coverage percentages are historical example content, explicitly labeled as not measured.",
+    "The screenshot preserves the historical 1440 × 1200 viewport; CDP also inspects real rendered nodes below the viewport."
+  ]
+}

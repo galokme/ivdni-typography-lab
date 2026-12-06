@@ -1,0 +1,1071 @@
+{
+  "id": "B-light-480",
+  "baseline": "4aefa0def76f19996101c162eefff85ecaee2dc4",
+  "configuration": {
+    "name": "Instrument / Spectral",
+    "ui": "Instrument Sans Variable",
+    "prose": "Spectral",
+    "cjk": "Noto Sans SC Variable",
+    "mono": "JetBrains Mono Variable",
+    "optionalSerif": "Noto Serif SC Variable"
+  },
+  "system": "B",
+  "theme": "light",
+  "width": 480,
+  "optionalCjkSerif": false,
+  "viewport": {
+    "width": 1440,
+    "height": 1420
+  },
+  "dpr": 1,
+  "locale": "zh-CN",
+  "browser": "158.0.8127.108",
+  "platform": "win32 10.0.26340",
+  "cache": "new context; cache disabled; loopback Vite preview; no throttling",
+  "fontMethod": "CSS.getPlatformFontsForNode",
+  "contentSHA256": "8175dd0a8a33f4fd1d833470a0a7bb8a9b32cc70bd600572189edb51b0488025",
+  "pngSHA256": "c193ea6ea1a882e850797dd9513cf90d4436a335e561284d80103f6a2c8a727f",
+  "fontBodyBytes": 1134632,
+  "fontRequestSpanMs": 95.9,
+  "faceMatches": {
+    "strong": {
+      "requestedWeight": "600",
+      "requestedStyle": "normal",
+      "synthetic": "disabled by font-synthesis:none; unmatched requests resolve to a real nearest face",
+      "faces": [
+        {
+          "postscript": "Spectral-Medium",
+          "association": "loaded binary candidates matched by PostScript or variable family; shards may share internal names",
+          "files": [
+            {
+              "path": "public/fonts/spectral/spectral-latin-500-normal.woff2",
+              "subfamily": "Regular",
+              "axes": {},
+              "italicAngle": 0
+            }
+          ],
+          "realItalic": false,
+          "realRequestedWeight": false
+        }
+      ]
+    },
+    "italic": {
+      "requestedWeight": "400",
+      "requestedStyle": "italic",
+      "synthetic": "disabled by font-synthesis:none; unmatched requests resolve to a real nearest face",
+      "faces": [
+        {
+          "postscript": "Spectral-Italic",
+          "association": "loaded binary candidates matched by PostScript or variable family; shards may share internal names",
+          "files": [
+            {
+              "path": "public/fonts/spectral/spectral-latin-400-italic.woff2",
+              "subfamily": "Italic",
+              "axes": {},
+              "italicAngle": -10
+            }
+          ],
+          "realItalic": true,
+          "realRequestedWeight": false
+        }
+      ]
+    }
+  },
+  "proofs": {
+    "agent-zh": {
+      "text": "我把两段文字放回同一份阅读笔记。第一遍只看断行：句子在窄栏里是否仍能一口气读完？第二遍才看数字，特别是括号前的空隙，以及中文逗号与英文版本号相邻时的位置。",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 77
+        }
+      ]
+    },
+    "agent-en": {
+      "text": "Read the paragraph once at its natural pace. Then follow the revision into the table: a narrow column should change where a sentence wraps, not which words belong together.",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Spectral",
+          "postScriptName": "Spectral-Regular",
+          "isCustomFont": true,
+          "glyphCount": 170
+        }
+      ]
+    },
+    "event": {
+      "text": "note.compare 校对",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 13
+        },
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 2
+        }
+      ]
+    },
+    "error": {
+      "text": "示例错误：批注未同步。请保留草稿。",
+      "familyStack": "\"Instrument Sans Variable\", \"Noto Sans SC Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 17
+        }
+      ]
+    },
+    "heading": {
+      "text": "行间的尺度",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    "subtitle": {
+      "text": "Notes on a measured page",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Spectral",
+          "postScriptName": "Spectral-Regular",
+          "isCustomFont": true,
+          "glyphCount": 24
+        }
+      ]
+    },
+    "mixed": {
+      "text": "阅读时，注意 revision 2.10 两侧的节奏。保留原文的中英文标点：全角（注）与半角 (note) 不是同一个符号。在改动任何 token 前，先确认同一段话在窄栏和宽栏中的停顿。",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Spectral",
+          "postScriptName": "Spectral-Regular",
+          "isCustomFont": true,
+          "glyphCount": 30
+        },
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 64
+        }
+      ]
+    },
+    "italic": {
+      "text": "A margin is part of the sentence.",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "italic",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Spectral",
+          "postScriptName": "Spectral-Italic",
+          "isCustomFont": true,
+          "glyphCount": 33
+        }
+      ]
+    },
+    "math": {
+      "text": "Δx = Σ(xᵢ − μ) / n",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Spectral",
+          "postScriptName": "Spectral-Regular",
+          "isCustomFont": true,
+          "glyphCount": 14
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 1
+        },
+        {
+          "familyName": "SimSun",
+          "postScriptName": "SimSun",
+          "isCustomFont": false,
+          "glyphCount": 3
+        }
+      ]
+    },
+    "code": {
+      "text": "const note = \"校样\";\n- const width = 320;\n+ const width = 480;",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 56
+        },
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 2
+        }
+      ]
+    },
+    "digits": {
+      "text": "003.40",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 6
+        }
+      ]
+    },
+    "ui-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"Instrument Sans Variable\", \"Noto Sans SC Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Instrument Sans",
+          "postScriptName": "Instrument-Sans",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "ui-han": {
+      "text": "中文校样",
+      "familyStack": "\"Instrument Sans Variable\", \"Noto Sans SC Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "prose-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Spectral",
+          "postScriptName": "Spectral-Regular",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "prose-han": {
+      "text": "中文校样",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "mono-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "mono-han": {
+      "text": "中文校样",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "chinese-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"Noto Sans SC Variable\", \"Instrument Sans Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "chinese-han": {
+      "text": "中文校样",
+      "familyStack": "\"Noto Sans SC Variable\", \"Instrument Sans Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "strong": {
+      "text": "Revision 600",
+      "familyStack": "Spectral, \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "600",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Spectral Medium",
+          "postScriptName": "Spectral-Medium",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    }
+  },
+  "measured": {
+    "fontSetStatus": "loaded",
+    "stylesheets": [
+      {
+        "href": "/assets/phase2-fonts-k_oyb_Xg.css",
+        "attached": true
+      },
+      {
+        "href": "/assets/main-Cje9_NKn.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/schibsted-grotesk/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/instrument-sans/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/spectral/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/newsreader/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/noto-sans-sc/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/noto-serif-sc/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/jetbrains-mono/index.css",
+        "attached": true
+      }
+    ],
+    "agentWidth": 480,
+    "overflow": false,
+    "documentHeight": 1420,
+    "proofBottom": 1205.28125,
+    "inkAt16px": {
+      "ui": {
+        "0": {
+          "advance": 10.656,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 6.256,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 8.72,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 9.184,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.184,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 9.584,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 8.512,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.312,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 9.76,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "x": {
+          "advance": 8.816,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 11.776,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4.08,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4.08,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 0
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 6.496,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 2
+        },
+        "0123456789": {
+          "advance": 90.416,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      },
+      "prose": {
+        "0": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "1": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "4": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "6": {
+          "advance": 8,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "7": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "9": {
+          "advance": 8,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 1
+        },
+        "x": {
+          "advance": 7.936,
+          "inkAboveBaseline": 7,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 12.96,
+          "inkAboveBaseline": 10,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 0
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 4,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 3
+        },
+        "0123456789": {
+          "advance": 80,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 1
+        }
+      },
+      "chinese": {
+        "0": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "x": {
+          "advance": 7.968,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 11.648,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4.448,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4.448,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 1
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 5.408,
+          "inkAboveBaseline": 13,
+          "inkBelowBaseline": 4
+        },
+        "0123456789": {
+          "advance": 88.8,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      },
+      "mono": {
+        "0": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "x": {
+          "advance": 9.6,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 9.6,
+          "inkAboveBaseline": 3,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 9.6,
+          "inkAboveBaseline": 3,
+          "inkBelowBaseline": 1
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 9.6,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "0123456789": {
+          "advance": 96,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      }
+    },
+    "lines": {
+      "agent-zh": [
+        "我把两段文字放回同一份阅读笔记。第一遍只看断行：句子在",
+        "窄栏里是否仍能一口气读完？第二遍才看数字，特别是括号前",
+        "的空隙，以及中文逗号与英文版本号相邻时的位置。"
+      ],
+      "agent-en": [
+        "Read the paragraph once at its natural pace. Then follow the ",
+        "revision into the table: a narrow column should change where ",
+        "a sentence wraps, not which words belong together."
+      ],
+      "mixed": [
+        "阅读时，注意 revision 2.10 两侧的节奏。保留原文的中英文标点：全角（注）与半角 (note) 不是同一个符号。",
+        "在改动任何 token 前，先确认同一段话在窄栏和宽栏中的停顿。"
+      ]
+    },
+    "resources": [
+      {
+        "path": "/fonts/instrument-sans/files/instrument-sans-latin-wght-normal.woff2",
+        "startMs": 70.1,
+        "durationMs": 4.9,
+        "endMs": 75,
+        "transferBytes": 30392,
+        "encodedBodyBytes": 30092
+      },
+      {
+        "path": "/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+        "startMs": 76.2,
+        "durationMs": 7.3,
+        "endMs": 83.5,
+        "transferBytes": 40704,
+        "encodedBodyBytes": 40404
+      },
+      {
+        "path": "/fonts/spectral/spectral-latin-400-normal.woff2",
+        "startMs": 76.3,
+        "durationMs": 8,
+        "endMs": 84.3,
+        "transferBytes": 21996,
+        "encodedBodyBytes": 21696
+      },
+      {
+        "path": "/fonts/spectral/spectral-latin-400-italic.woff2",
+        "startMs": 76.5,
+        "durationMs": 8.1,
+        "endMs": 84.6,
+        "transferBytes": 23012,
+        "encodedBodyBytes": 22712
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-latin-wght-normal.woff2",
+        "startMs": 76.8,
+        "durationMs": 7.2,
+        "endMs": 84,
+        "transferBytes": 25540,
+        "encodedBodyBytes": 25240
+      },
+      {
+        "path": "/fonts/spectral/spectral-latin-500-normal.woff2",
+        "startMs": 76.8,
+        "durationMs": 8,
+        "endMs": 84.8,
+        "transferBytes": 23136,
+        "encodedBodyBytes": 22836
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-87-wght-normal.woff2",
+        "startMs": 78.7,
+        "durationMs": 6.2,
+        "endMs": 84.9,
+        "transferBytes": 8312,
+        "encodedBodyBytes": 8012
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-118-wght-normal.woff2",
+        "startMs": 89.4,
+        "durationMs": 5.3,
+        "endMs": 94.7,
+        "transferBytes": 46492,
+        "encodedBodyBytes": 46192
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-117-wght-normal.woff2",
+        "startMs": 89.4,
+        "durationMs": 6,
+        "endMs": 95.4,
+        "transferBytes": 52764,
+        "encodedBodyBytes": 52464
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-116-wght-normal.woff2",
+        "startMs": 89.5,
+        "durationMs": 5.5,
+        "endMs": 95,
+        "transferBytes": 53284,
+        "encodedBodyBytes": 52984
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-115-wght-normal.woff2",
+        "startMs": 89.6,
+        "durationMs": 23.8,
+        "endMs": 113.4,
+        "transferBytes": 56808,
+        "encodedBodyBytes": 56508
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-119-wght-normal.woff2",
+        "startMs": 103.7,
+        "durationMs": 6.5,
+        "endMs": 110.2,
+        "transferBytes": 77100,
+        "encodedBodyBytes": 76800
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-113-wght-normal.woff2",
+        "startMs": 103.7,
+        "durationMs": 8.3,
+        "endMs": 112,
+        "transferBytes": 58948,
+        "encodedBodyBytes": 58648
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-108-wght-normal.woff2",
+        "startMs": 109.2,
+        "durationMs": 5,
+        "endMs": 114.2,
+        "transferBytes": 64852,
+        "encodedBodyBytes": 64552
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-114-wght-normal.woff2",
+        "startMs": 129.8,
+        "durationMs": 6.4,
+        "endMs": 136.2,
+        "transferBytes": 58264,
+        "encodedBodyBytes": 57964
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-112-wght-normal.woff2",
+        "startMs": 129.8,
+        "durationMs": 6.7,
+        "endMs": 136.5,
+        "transferBytes": 57948,
+        "encodedBodyBytes": 57648
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-111-wght-normal.woff2",
+        "startMs": 129.8,
+        "durationMs": 7.2,
+        "endMs": 137,
+        "transferBytes": 62964,
+        "encodedBodyBytes": 62664
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-109-wght-normal.woff2",
+        "startMs": 129.9,
+        "durationMs": 6.9,
+        "endMs": 136.8,
+        "transferBytes": 60672,
+        "encodedBodyBytes": 60372
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-107-wght-normal.woff2",
+        "startMs": 129.9,
+        "durationMs": 8.6,
+        "endMs": 138.5,
+        "transferBytes": 61376,
+        "encodedBodyBytes": 61076
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-106-wght-normal.woff2",
+        "startMs": 130,
+        "durationMs": 8.4,
+        "endMs": 138.4,
+        "transferBytes": 62936,
+        "encodedBodyBytes": 62636
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-104-wght-normal.woff2",
+        "startMs": 130,
+        "durationMs": 10.3,
+        "endMs": 140.3,
+        "transferBytes": 61888,
+        "encodedBodyBytes": 61588
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-105-wght-normal.woff2",
+        "startMs": 146.1,
+        "durationMs": 3.9,
+        "endMs": 150,
+        "transferBytes": 62128,
+        "encodedBodyBytes": 61828
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-110-wght-normal.woff2",
+        "startMs": 151.7,
+        "durationMs": 4.2,
+        "endMs": 155.9,
+        "transferBytes": 61772,
+        "encodedBodyBytes": 61472
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-latin-ext-wght-normal.woff2",
+        "startMs": 162.3,
+        "durationMs": 3.7,
+        "endMs": 166,
+        "transferBytes": 8544,
+        "encodedBodyBytes": 8244
+      }
+    ]
+  }
+}

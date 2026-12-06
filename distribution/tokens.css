@@ -1,0 +1,76 @@
+/* TYPO-003 | candidate only. Load the selected licensed font faces first. */
+[data-system="A"] {
+  --type-ui: 'Schibsted Grotesk Variable', 'Noto Sans SC Variable', sans-serif;
+  --type-prose: 'Spectral', 'Noto Sans SC Variable', serif;
+  --type-chinese: 'Noto Sans SC Variable', 'Schibsted Grotesk Variable', sans-serif;
+  --type-chineseSerif: 'Noto Serif SC Variable', 'Spectral', 'Noto Sans SC Variable', serif;
+  --type-mono: 'JetBrains Mono Variable', 'Noto Sans SC Variable', monospace;
+  --body-size: 16px;
+  --body-leading: 1.65;
+  --display-size: 42px;
+  --code-size: 13px;
+  --regular: 400;
+  --ui-strong: 600;
+  font-synthesis: none;
+}
+[data-system="A"][data-serif="on"] { --type-prose: 'Spectral', 'Noto Serif SC Variable', 'Noto Sans SC Variable', serif; }
+[data-system="B"] {
+  --type-ui: 'Instrument Sans Variable', 'Noto Sans SC Variable', sans-serif;
+  --type-prose: 'Spectral', 'Noto Sans SC Variable', serif;
+  --type-chinese: 'Noto Sans SC Variable', 'Instrument Sans Variable', sans-serif;
+  --type-chineseSerif: 'Noto Serif SC Variable', 'Spectral', 'Noto Sans SC Variable', serif;
+  --type-mono: 'JetBrains Mono Variable', 'Noto Sans SC Variable', monospace;
+  --body-size: 16px;
+  --body-leading: 1.65;
+  --display-size: 42px;
+  --code-size: 13px;
+  --regular: 400;
+  --ui-strong: 600;
+  font-synthesis: none;
+}
+[data-system="B"][data-serif="on"] { --type-prose: 'Spectral', 'Noto Serif SC Variable', 'Noto Sans SC Variable', serif; }
+[data-system="C"] {
+  --type-ui: 'Instrument Sans Variable', 'Noto Sans SC Variable', sans-serif;
+  --type-prose: 'Newsreader Variable', 'Noto Sans SC Variable', serif;
+  --type-chinese: 'Noto Sans SC Variable', 'Instrument Sans Variable', sans-serif;
+  --type-chineseSerif: 'Noto Serif SC Variable', 'Newsreader Variable', 'Noto Sans SC Variable', serif;
+  --type-mono: 'JetBrains Mono Variable', 'Noto Sans SC Variable', monospace;
+  --body-size: 16px;
+  --body-leading: 1.65;
+  --display-size: 42px;
+  --code-size: 13px;
+  --regular: 400;
+  --ui-strong: 600;
+  font-synthesis: none;
+}
+[data-system="C"][data-serif="on"] { --type-prose: 'Newsreader Variable', 'Noto Serif SC Variable', 'Noto Sans SC Variable', serif; }
+[data-system="D"] {
+  --type-ui: 'Instrument Sans Variable', 'Source Han Sans SC Phase II', sans-serif;
+  --type-prose: 'IBM Plex Serif Phase II', 'Source Han Sans SC Phase II', serif;
+  --type-chinese: 'Source Han Sans SC Phase II', 'Instrument Sans Variable', sans-serif;
+  --type-chineseSerif: 'Source Han Serif SC Phase II', 'IBM Plex Serif Phase II', 'Source Han Sans SC Phase II', serif;
+  --type-mono: 'JetBrains Mono Variable', 'Source Han Sans SC Phase II', monospace;
+  --body-size: 16px;
+  --body-leading: 1.65;
+  --display-size: 42px;
+  --code-size: 13px;
+  --regular: 400;
+  --ui-strong: 600;
+  font-synthesis: none;
+}
+[data-system="D"][data-serif="on"] { --type-prose: 'IBM Plex Serif Phase II', 'Source Han Serif SC Phase II', 'Source Han Sans SC Phase II', serif; }
+[data-system="E"] {
+  --type-ui: 'Geist Sans Phase II', 'Noto Sans SC Variable', sans-serif;
+  --type-prose: 'Geist Serif Phase II', 'Noto Sans SC Variable', serif;
+  --type-chinese: 'Noto Sans SC Variable', 'Geist Sans Phase II', sans-serif;
+  --type-chineseSerif: 'Noto Serif SC Variable', 'Geist Serif Phase II', 'Noto Sans SC Variable', serif;
+  --type-mono: 'Geist Mono Phase II', 'Noto Sans SC Variable', monospace;
+  --body-size: 16px;
+  --body-leading: 1.65;
+  --display-size: 42px;
+  --code-size: 13px;
+  --regular: 400;
+  --ui-strong: 600;
+  font-synthesis: none;
+}
+[data-system="E"][data-serif="on"] { --type-prose: 'Geist Serif Phase II', 'Noto Serif SC Variable', 'Noto Sans SC Variable', serif; }

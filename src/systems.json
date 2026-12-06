@@ -1,0 +1,7 @@
+{
+  "A":{"name":"Schibsted / Spectral","ui":"Schibsted Grotesk Variable","prose":"Spectral","cjk":"Noto Sans SC Variable","mono":"JetBrains Mono Variable","optionalSerif":"Noto Serif SC Variable"},
+  "B":{"name":"Instrument / Spectral","ui":"Instrument Sans Variable","prose":"Spectral","cjk":"Noto Sans SC Variable","mono":"JetBrains Mono Variable","optionalSerif":"Noto Serif SC Variable"},
+  "C":{"name":"Instrument / Newsreader","ui":"Instrument Sans Variable","prose":"Newsreader Variable","cjk":"Noto Sans SC Variable","mono":"JetBrains Mono Variable","optionalSerif":"Noto Serif SC Variable"},
+  "D":{"name":"Instrument / Plex","ui":"Instrument Sans Variable","prose":"IBM Plex Serif Phase II","cjk":"Source Han Sans SC Phase II","mono":"JetBrains Mono Variable","optionalSerif":"Source Han Serif SC Phase II"},
+  "E":{"name":"Geist / Geist Serif","ui":"Geist Sans Phase II","prose":"Geist Serif Phase II","cjk":"Noto Sans SC Variable","mono":"Geist Mono Phase II","optionalSerif":"Noto Serif SC Variable"}
+}
