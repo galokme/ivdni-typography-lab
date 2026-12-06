@@ -1,0 +1,1107 @@
+{
+  "id": "C-dark-320",
+  "baseline": "4aefa0def76f19996101c162eefff85ecaee2dc4",
+  "configuration": {
+    "name": "Instrument / Newsreader",
+    "ui": "Instrument Sans Variable",
+    "prose": "Newsreader Variable",
+    "cjk": "Noto Sans SC Variable",
+    "mono": "JetBrains Mono Variable",
+    "optionalSerif": "Noto Serif SC Variable"
+  },
+  "system": "C",
+  "theme": "dark",
+  "width": 320,
+  "optionalCjkSerif": false,
+  "viewport": {
+    "width": 1440,
+    "height": 1420
+  },
+  "dpr": 1,
+  "locale": "zh-CN",
+  "browser": "158.0.8127.108",
+  "platform": "win32 10.0.26340",
+  "cache": "new context; cache disabled; loopback Vite preview; no throttling",
+  "fontMethod": "CSS.getPlatformFontsForNode",
+  "contentSHA256": "8175dd0a8a33f4fd1d833470a0a7bb8a9b32cc70bd600572189edb51b0488025",
+  "pngSHA256": "eefa8e42595cba995d59f0b8bf6b58068d4a23f193a1716d2f708287a3bfa0f8",
+  "fontBodyBytes": 1161716,
+  "fontRequestSpanMs": 231.8,
+  "faceMatches": {
+    "strong": {
+      "requestedWeight": "600",
+      "requestedStyle": "normal",
+      "synthetic": "disabled by font-synthesis:none; unmatched requests resolve to a real nearest face",
+      "faces": [
+        {
+          "postscript": "Newsreader-16pt-16pt-SemiBold",
+          "association": "loaded binary candidates matched by PostScript or variable family; shards may share internal names",
+          "files": [
+            {
+              "path": "public/fonts/newsreader/files/newsreader-latin-ext-wght-normal.woff2",
+              "subfamily": "Regular",
+              "axes": {
+                "wght": {
+                  "name": "Weight",
+                  "min": 200,
+                  "default": 400,
+                  "max": 800
+                }
+              },
+              "italicAngle": 0
+            },
+            {
+              "path": "public/fonts/newsreader/files/newsreader-latin-wght-normal.woff2",
+              "subfamily": "Regular",
+              "axes": {
+                "wght": {
+                  "name": "Weight",
+                  "min": 200,
+                  "default": 400,
+                  "max": 800
+                }
+              },
+              "italicAngle": 0
+            }
+          ],
+          "realItalic": false,
+          "realRequestedWeight": true
+        }
+      ]
+    },
+    "italic": {
+      "requestedWeight": "400",
+      "requestedStyle": "italic",
+      "synthetic": "disabled by font-synthesis:none; unmatched requests resolve to a real nearest face",
+      "faces": [
+        {
+          "postscript": "Newsreader-16pt-16pt",
+          "association": "loaded binary candidates matched by PostScript or variable family; shards may share internal names",
+          "files": [
+            {
+              "path": "public/fonts/newsreader/files/newsreader-latin-ext-wght-normal.woff2",
+              "subfamily": "Regular",
+              "axes": {
+                "wght": {
+                  "name": "Weight",
+                  "min": 200,
+                  "default": 400,
+                  "max": 800
+                }
+              },
+              "italicAngle": 0
+            },
+            {
+              "path": "public/fonts/newsreader/files/newsreader-latin-wght-normal.woff2",
+              "subfamily": "Regular",
+              "axes": {
+                "wght": {
+                  "name": "Weight",
+                  "min": 200,
+                  "default": 400,
+                  "max": 800
+                }
+              },
+              "italicAngle": 0
+            }
+          ],
+          "realItalic": false,
+          "realRequestedWeight": true
+        }
+      ]
+    }
+  },
+  "proofs": {
+    "agent-zh": {
+      "text": "我把两段文字放回同一份阅读笔记。第一遍只看断行：句子在窄栏里是否仍能一口气读完？第二遍才看数字，特别是括号前的空隙，以及中文逗号与英文版本号相邻时的位置。",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 77
+        }
+      ]
+    },
+    "agent-en": {
+      "text": "Read the paragraph once at its natural pace. Then follow the revision into the table: a narrow column should change where a sentence wraps, not which words belong together.",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Newsreader 16pt 16pt",
+          "postScriptName": "Newsreader-16pt-16pt",
+          "isCustomFont": true,
+          "glyphCount": 168
+        }
+      ]
+    },
+    "event": {
+      "text": "note.compare 校对",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 13
+        },
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 2
+        }
+      ]
+    },
+    "error": {
+      "text": "示例错误：批注未同步。请保留草稿。",
+      "familyStack": "\"Instrument Sans Variable\", \"Noto Sans SC Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 17
+        }
+      ]
+    },
+    "heading": {
+      "text": "行间的尺度",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    "subtitle": {
+      "text": "Notes on a measured page",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Newsreader 16pt 16pt",
+          "postScriptName": "Newsreader-16pt-16pt",
+          "isCustomFont": true,
+          "glyphCount": 24
+        }
+      ]
+    },
+    "mixed": {
+      "text": "阅读时，注意 revision 2.10 两侧的节奏。保留原文的中英文标点：全角（注）与半角 (note) 不是同一个符号。在改动任何 token 前，先确认同一段话在窄栏和宽栏中的停顿。",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 64
+        },
+        {
+          "familyName": "Newsreader 16pt 16pt",
+          "postScriptName": "Newsreader-16pt-16pt",
+          "isCustomFont": true,
+          "glyphCount": 30
+        }
+      ]
+    },
+    "italic": {
+      "text": "A margin is part of the sentence.",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "italic",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Newsreader 16pt 16pt",
+          "postScriptName": "Newsreader-16pt-16pt",
+          "isCustomFont": true,
+          "glyphCount": 33
+        }
+      ]
+    },
+    "math": {
+      "text": "Δx = Σ(xᵢ − μ) / n",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Newsreader 16pt 16pt",
+          "postScriptName": "Newsreader-16pt-16pt",
+          "isCustomFont": true,
+          "glyphCount": 14
+        },
+        {
+          "familyName": "Times New Roman",
+          "postScriptName": "TimesNewRomanPSMT",
+          "isCustomFont": false,
+          "glyphCount": 1
+        },
+        {
+          "familyName": "SimSun",
+          "postScriptName": "SimSun",
+          "isCustomFont": false,
+          "glyphCount": 3
+        }
+      ]
+    },
+    "code": {
+      "text": "const note = \"校样\";\n- const width = 320;\n+ const width = 480;",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 56
+        },
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 2
+        }
+      ]
+    },
+    "digits": {
+      "text": "003.40",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 6
+        }
+      ]
+    },
+    "ui-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"Instrument Sans Variable\", \"Noto Sans SC Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Instrument Sans",
+          "postScriptName": "Instrument-Sans",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "ui-han": {
+      "text": "中文校样",
+      "familyStack": "\"Instrument Sans Variable\", \"Noto Sans SC Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "prose-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Newsreader 16pt 16pt",
+          "postScriptName": "Newsreader-16pt-16pt",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "prose-han": {
+      "text": "中文校样",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "mono-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "JetBrains Mono",
+          "postScriptName": "JetBrains-Mono",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "mono-han": {
+      "text": "中文校样",
+      "familyStack": "\"JetBrains Mono Variable\", \"Noto Sans SC Variable\", monospace",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "chinese-latin": {
+      "text": "Atelier 0123",
+      "familyStack": "\"Noto Sans SC Variable\", \"Instrument Sans Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    "chinese-han": {
+      "text": "中文校样",
+      "familyStack": "\"Noto Sans SC Variable\", \"Instrument Sans Variable\", sans-serif",
+      "requestedWeight": "400",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Noto Sans SC Thin",
+          "postScriptName": "Noto-Sans-SC-Thin",
+          "isCustomFont": true,
+          "glyphCount": 4
+        }
+      ]
+    },
+    "strong": {
+      "text": "Revision 600",
+      "familyStack": "\"Newsreader Variable\", \"Noto Sans SC Variable\", serif",
+      "requestedWeight": "600",
+      "requestedStyle": "normal",
+      "synthesis": "none",
+      "fonts": [
+        {
+          "familyName": "Newsreader 16pt 16pt",
+          "postScriptName": "Newsreader-16pt-16pt-SemiBold",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    }
+  },
+  "measured": {
+    "fontSetStatus": "loaded",
+    "stylesheets": [
+      {
+        "href": "/assets/phase2-fonts-k_oyb_Xg.css",
+        "attached": true
+      },
+      {
+        "href": "/assets/main-Cje9_NKn.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/schibsted-grotesk/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/instrument-sans/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/spectral/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/newsreader/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/noto-sans-sc/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/noto-serif-sc/index.css",
+        "attached": true
+      },
+      {
+        "href": "/fonts/jetbrains-mono/index.css",
+        "attached": true
+      }
+    ],
+    "agentWidth": 320,
+    "overflow": false,
+    "documentHeight": 1420,
+    "proofBottom": 1209.28125,
+    "inkAt16px": {
+      "ui": {
+        "0": {
+          "advance": 10.656,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 6.256,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 8.72,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 9.184,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.184,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 9.584,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 8.512,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.312,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 9.76,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "x": {
+          "advance": 8.816,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 11.776,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4.08,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4.08,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 0
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 6.496,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 2
+        },
+        "0123456789": {
+          "advance": 90.416,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      },
+      "prose": {
+        "0": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 1
+        },
+        "3": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.064,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 9.064,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 9.064,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 1
+        },
+        "x": {
+          "advance": 8.112,
+          "inkAboveBaseline": 7,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 12.8,
+          "inkAboveBaseline": 11,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 3.816,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 3.68,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 1
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 4.56,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 3
+        },
+        "0123456789": {
+          "advance": 90.64,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      },
+      "chinese": {
+        "0": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 8.88,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "x": {
+          "advance": 7.968,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 11.648,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 4.448,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 4.448,
+          "inkAboveBaseline": 2,
+          "inkBelowBaseline": 1
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 5.408,
+          "inkAboveBaseline": 13,
+          "inkBelowBaseline": 4
+        },
+        "0123456789": {
+          "advance": 88.8,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      },
+      "mono": {
+        "0": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "1": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "2": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "3": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "4": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "5": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "6": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "7": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "8": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        },
+        "9": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "x": {
+          "advance": 9.6,
+          "inkAboveBaseline": 9,
+          "inkBelowBaseline": 0
+        },
+        "H": {
+          "advance": 9.6,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 0
+        },
+        "中": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "，": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 2
+        },
+        ",": {
+          "advance": 9.6,
+          "inkAboveBaseline": 3,
+          "inkBelowBaseline": 3
+        },
+        "。": {
+          "advance": 16,
+          "inkAboveBaseline": 4,
+          "inkBelowBaseline": 1
+        },
+        ".": {
+          "advance": 9.6,
+          "inkAboveBaseline": 3,
+          "inkBelowBaseline": 1
+        },
+        "（": {
+          "advance": 16,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "(": {
+          "advance": 9.6,
+          "inkAboveBaseline": 14,
+          "inkBelowBaseline": 2
+        },
+        "0123456789": {
+          "advance": 96,
+          "inkAboveBaseline": 12,
+          "inkBelowBaseline": 1
+        }
+      }
+    },
+    "lines": {
+      "agent-zh": [
+        "我把两段文字放回同一份阅读笔记。第",
+        "一遍只看断行：句子在窄栏里是否仍能",
+        "一口气读完？第二遍才看数字，特别是",
+        "括号前的空隙，以及中文逗号与英文版",
+        "本号相邻时的位置。"
+      ],
+      "agent-en": [
+        "Read the paragraph once at its natural ",
+        "pace. Then follow the revision into the ",
+        "table: a narrow column should change ",
+        "where a sentence wraps, not which words ",
+        "belong together."
+      ],
+      "mixed": [
+        "阅读时，注意 revision 2.10 两侧的节奏。保留原文的中英文标点：全角（注）与半角 (note) 不是同一个符号。在",
+        "改动任何 token 前，先确认同一段话在窄栏和宽栏中的停顿。"
+      ]
+    },
+    "resources": [
+      {
+        "path": "/fonts/instrument-sans/files/instrument-sans-latin-wght-normal.woff2",
+        "startMs": 59.6,
+        "durationMs": 3.5,
+        "endMs": 63.1,
+        "transferBytes": 30392,
+        "encodedBodyBytes": 30092
+      },
+      {
+        "path": "/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+        "startMs": 65.3,
+        "durationMs": 6.4,
+        "endMs": 71.7,
+        "transferBytes": 40704,
+        "encodedBodyBytes": 40404
+      },
+      {
+        "path": "/fonts/newsreader/files/newsreader-latin-wght-normal.woff2",
+        "startMs": 65.3,
+        "durationMs": 6.7,
+        "endMs": 72,
+        "transferBytes": 58384,
+        "encodedBodyBytes": 58084
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-latin-wght-normal.woff2",
+        "startMs": 65.6,
+        "durationMs": 7.2,
+        "endMs": 72.8,
+        "transferBytes": 25540,
+        "encodedBodyBytes": 25240
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-87-wght-normal.woff2",
+        "startMs": 66.6,
+        "durationMs": 6.8,
+        "endMs": 73.4,
+        "transferBytes": 8312,
+        "encodedBodyBytes": 8012
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-118-wght-normal.woff2",
+        "startMs": 78.1,
+        "durationMs": 4.9,
+        "endMs": 83,
+        "transferBytes": 46492,
+        "encodedBodyBytes": 46192
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-117-wght-normal.woff2",
+        "startMs": 78.1,
+        "durationMs": 5.4,
+        "endMs": 83.5,
+        "transferBytes": 52764,
+        "encodedBodyBytes": 52464
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-115-wght-normal.woff2",
+        "startMs": 78.2,
+        "durationMs": 5.8,
+        "endMs": 84,
+        "transferBytes": 56808,
+        "encodedBodyBytes": 56508
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-116-wght-normal.woff2",
+        "startMs": 78.2,
+        "durationMs": 16.1,
+        "endMs": 94.3,
+        "transferBytes": 53284,
+        "encodedBodyBytes": 52984
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-113-wght-normal.woff2",
+        "startMs": 89.5,
+        "durationMs": 4.5,
+        "endMs": 94,
+        "transferBytes": 58948,
+        "encodedBodyBytes": 58648
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-119-wght-normal.woff2",
+        "startMs": 89.5,
+        "durationMs": 6.2,
+        "endMs": 95.7,
+        "transferBytes": 77100,
+        "encodedBodyBytes": 76800
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-108-wght-normal.woff2",
+        "startMs": 94.6,
+        "durationMs": 6.2,
+        "endMs": 100.8,
+        "transferBytes": 64852,
+        "encodedBodyBytes": 64552
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-114-wght-normal.woff2",
+        "startMs": 116.6,
+        "durationMs": 8.7,
+        "endMs": 125.3,
+        "transferBytes": 58264,
+        "encodedBodyBytes": 57964
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-111-wght-normal.woff2",
+        "startMs": 116.7,
+        "durationMs": 9.2,
+        "endMs": 125.9,
+        "transferBytes": 62964,
+        "encodedBodyBytes": 62664
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-112-wght-normal.woff2",
+        "startMs": 116.7,
+        "durationMs": 9.4,
+        "endMs": 126.1,
+        "transferBytes": 57948,
+        "encodedBodyBytes": 57648
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-109-wght-normal.woff2",
+        "startMs": 116.7,
+        "durationMs": 9.7,
+        "endMs": 126.4,
+        "transferBytes": 60672,
+        "encodedBodyBytes": 60372
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-107-wght-normal.woff2",
+        "startMs": 116.8,
+        "durationMs": 9.8,
+        "endMs": 126.6,
+        "transferBytes": 61376,
+        "encodedBodyBytes": 61076
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-106-wght-normal.woff2",
+        "startMs": 116.8,
+        "durationMs": 10.3,
+        "endMs": 127.1,
+        "transferBytes": 62936,
+        "encodedBodyBytes": 62636
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-104-wght-normal.woff2",
+        "startMs": 116.9,
+        "durationMs": 14.3,
+        "endMs": 131.2,
+        "transferBytes": 61888,
+        "encodedBodyBytes": 61588
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-105-wght-normal.woff2",
+        "startMs": 134.5,
+        "durationMs": 4.5,
+        "endMs": 139,
+        "transferBytes": 62128,
+        "encodedBodyBytes": 61828
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-110-wght-normal.woff2",
+        "startMs": 140.3,
+        "durationMs": 4.4,
+        "endMs": 144.7,
+        "transferBytes": 61772,
+        "encodedBodyBytes": 61472
+      },
+      {
+        "path": "/fonts/newsreader/files/newsreader-latin-ext-wght-normal.woff2",
+        "startMs": 151,
+        "durationMs": 4.9,
+        "endMs": 155.9,
+        "transferBytes": 36544,
+        "encodedBodyBytes": 36244
+      },
+      {
+        "path": "/fonts/noto-sans-sc/files/noto-sans-sc-latin-ext-wght-normal.woff2",
+        "startMs": 286,
+        "durationMs": 5.4,
+        "endMs": 291.4,
+        "transferBytes": 8544,
+        "encodedBodyBytes": 8244
+      }
+    ]
+  }
+}

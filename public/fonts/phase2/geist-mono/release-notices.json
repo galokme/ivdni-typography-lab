@@ -1,0 +1,15 @@
+{
+  "upstream": "https://github.com/vercel/geist-font/releases/download/v1.9.2/geist-font-v1.9.2.zip",
+  "matching": "Every listed font matched the extracted upstream binary byte-for-byte. Full sidecar matched after newline/outer whitespace normalization. Copyrights below are verbatim name-table records in the unmodified fonts and supplement rather than replace the original license.",
+  "releaseLicense": "OFL.txt",
+  "licenseTextSHA256": "a82f1a26eae9d9f60d66505ad308141182aca9c6bc307650632e462973f21029",
+  "binaries": {
+    "GeistMono[wght].woff2": {
+      "sha256": "5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4",
+      "releasePath": "GeistMono/webfonts/GeistMono[wght].woff2"
+    }
+  },
+  "embeddedNotices": [
+    "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)"
+  ]
+}

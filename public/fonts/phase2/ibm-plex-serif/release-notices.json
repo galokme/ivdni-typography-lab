@@ -1,0 +1,15 @@
+{
+  "upstream": "https://registry.npmjs.org/@ibm/plex-serif/-/plex-serif-2.0.0.tgz",
+  "matching": "Every listed font matched the extracted upstream binary byte-for-byte. Full sidecar matched after newline/outer whitespace normalization. Copyrights below are verbatim name-table records in the unmodified fonts and supplement rather than replace the original license.",
+  "releaseLicense": "LICENSE.txt",
+  "licenseTextSHA256": "3f256fece63dbeffa40b6690409509a612c732e3760bb4024845aa2005d28dc3",
+  "binaries": {
+    "IBMPlexSerif-Regular.woff2": {
+      "sha256": "024ebce13cec984b46e350dd85fa7c01105c777e116bfe95f097ad7fa93f39f2",
+      "releasePath": "fonts/complete/woff2/IBMPlexSerif-Regular.woff2"
+    }
+  },
+  "embeddedNotices": [
+    "Copyright 2020 IBM Corp. All rights reserved."
+  ]
+}

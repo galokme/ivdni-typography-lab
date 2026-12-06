@@ -1,0 +1,330 @@
+{
+  "count": 20,
+  "contentSHA256": "8175dd0a8a33f4fd1d833470a0a7bb8a9b32cc70bd600572189edb51b0488025",
+  "viewport": {
+    "width": 1440,
+    "height": 1420
+  },
+  "rows": [
+    {
+      "id": "A-light-320",
+      "system": "A",
+      "width": 320,
+      "theme": "light",
+      "png": "A-light-320.png",
+      "manifest": "A-light-320.json",
+      "sha256": "01558e0d398adaaf57dd54040fb601abc4536ecbb4443f0849a4d0bd3f4a1dda",
+      "fontBodyBytes": 1151292,
+      "fontRequestSpanMs": 131.9,
+      "requests": 24,
+      "lines": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "A-dark-320",
+      "system": "A",
+      "width": 320,
+      "theme": "dark",
+      "png": "A-dark-320.png",
+      "manifest": "A-dark-320.json",
+      "sha256": "17e03417f18a0591e3a90f88351fd996816206963ec68d3ab742ce2c6645e883",
+      "fontBodyBytes": 1151292,
+      "fontRequestSpanMs": 146.5,
+      "requests": 24,
+      "lines": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "A-light-480",
+      "system": "A",
+      "width": 480,
+      "theme": "light",
+      "png": "A-light-480.png",
+      "manifest": "A-light-480.json",
+      "sha256": "c9b6b75a2035bdbebc2f21186c141177df7bad477dfeaa8488553267c1685f9c",
+      "fontBodyBytes": 1151292,
+      "fontRequestSpanMs": 96.6,
+      "requests": 24,
+      "lines": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "A-dark-480",
+      "system": "A",
+      "width": 480,
+      "theme": "dark",
+      "png": "A-dark-480.png",
+      "manifest": "A-dark-480.json",
+      "sha256": "5f06892872ba100d1b9dabb1f61bddf44480fda7680ce0752623b83b7ea93039",
+      "fontBodyBytes": 1151292,
+      "fontRequestSpanMs": 158.3,
+      "requests": 24,
+      "lines": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "B-light-320",
+      "system": "B",
+      "width": 320,
+      "theme": "light",
+      "png": "B-light-320.png",
+      "manifest": "B-light-320.json",
+      "sha256": "c3774242c0b5800d5e25545a8946c387eb0ebc53157350c55dea9702d36b5ea1",
+      "fontBodyBytes": 1134632,
+      "fontRequestSpanMs": 101,
+      "requests": 24,
+      "lines": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "B-dark-320",
+      "system": "B",
+      "width": 320,
+      "theme": "dark",
+      "png": "B-dark-320.png",
+      "manifest": "B-dark-320.json",
+      "sha256": "3fb44b961e1abfd81f41ee8d23314aebd0866e73050d3ce9865e694281dc86d9",
+      "fontBodyBytes": 1134632,
+      "fontRequestSpanMs": 94.6,
+      "requests": 24,
+      "lines": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "B-light-480",
+      "system": "B",
+      "width": 480,
+      "theme": "light",
+      "png": "B-light-480.png",
+      "manifest": "B-light-480.json",
+      "sha256": "c193ea6ea1a882e850797dd9513cf90d4436a335e561284d80103f6a2c8a727f",
+      "fontBodyBytes": 1134632,
+      "fontRequestSpanMs": 95.9,
+      "requests": 24,
+      "lines": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "B-dark-480",
+      "system": "B",
+      "width": 480,
+      "theme": "dark",
+      "png": "B-dark-480.png",
+      "manifest": "B-dark-480.json",
+      "sha256": "e0ca39a88d45a9a0db70274200a75f65f106e0b2e41b36e6df8d969e3a77dec2",
+      "fontBodyBytes": 1134632,
+      "fontRequestSpanMs": 98.9,
+      "requests": 24,
+      "lines": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "C-light-320",
+      "system": "C",
+      "width": 320,
+      "theme": "light",
+      "png": "C-light-320.png",
+      "manifest": "C-light-320.json",
+      "sha256": "7d02f1d3dfacae9f68a241f95a492131245d7b32a26c4cdba10e187266782a2b",
+      "fontBodyBytes": 1161716,
+      "fontRequestSpanMs": 169.7,
+      "requests": 23,
+      "lines": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "C-dark-320",
+      "system": "C",
+      "width": 320,
+      "theme": "dark",
+      "png": "C-dark-320.png",
+      "manifest": "C-dark-320.json",
+      "sha256": "eefa8e42595cba995d59f0b8bf6b58068d4a23f193a1716d2f708287a3bfa0f8",
+      "fontBodyBytes": 1161716,
+      "fontRequestSpanMs": 231.8,
+      "requests": 23,
+      "lines": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "C-light-480",
+      "system": "C",
+      "width": 480,
+      "theme": "light",
+      "png": "C-light-480.png",
+      "manifest": "C-light-480.json",
+      "sha256": "840e83b212938561f890a7b97b3901910c1b87207e779c5a459b4682243597ac",
+      "fontBodyBytes": 1161716,
+      "fontRequestSpanMs": 174.8,
+      "requests": 23,
+      "lines": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "C-dark-480",
+      "system": "C",
+      "width": 480,
+      "theme": "dark",
+      "png": "C-dark-480.png",
+      "manifest": "C-dark-480.json",
+      "sha256": "9214fbda20537612380a5dba1809c071fe586edc59de17c7be713ddfabe87471",
+      "fontBodyBytes": 1161716,
+      "fontRequestSpanMs": 181.9,
+      "requests": 23,
+      "lines": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "D-light-320",
+      "system": "D",
+      "width": 320,
+      "theme": "light",
+      "png": "D-light-320.png",
+      "manifest": "D-light-320.json",
+      "sha256": "94f0dc242ef76a738ca52ab0ac29b330c4e9a4abdb1050cd7d5af92d11ea2676",
+      "fontBodyBytes": 16669728,
+      "fontRequestSpanMs": 130.5,
+      "requests": 4,
+      "lines": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "D-dark-320",
+      "system": "D",
+      "width": 320,
+      "theme": "dark",
+      "png": "D-dark-320.png",
+      "manifest": "D-dark-320.json",
+      "sha256": "66062d66f49f49a82e44e340ff7b2773d892adbc00a6e9ce34abea40e28f66db",
+      "fontBodyBytes": 16669728,
+      "fontRequestSpanMs": 107.8,
+      "requests": 4,
+      "lines": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "D-light-480",
+      "system": "D",
+      "width": 480,
+      "theme": "light",
+      "png": "D-light-480.png",
+      "manifest": "D-light-480.json",
+      "sha256": "f8042b6a71a17f9698cb268f57f50d0e69f69dd3dbf26b2989a33d763363a4d0",
+      "fontBodyBytes": 16669728,
+      "fontRequestSpanMs": 128,
+      "requests": 4,
+      "lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "D-dark-480",
+      "system": "D",
+      "width": 480,
+      "theme": "dark",
+      "png": "D-dark-480.png",
+      "manifest": "D-dark-480.json",
+      "sha256": "a258b2a99f8a9c1b0a62675ea9f9540f0a5b34b0b44d79fafd4e506ea0e21f10",
+      "fontBodyBytes": 16669728,
+      "fontRequestSpanMs": 133.4,
+      "requests": 4,
+      "lines": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "E-light-320",
+      "system": "E",
+      "width": 320,
+      "theme": "light",
+      "png": "E-light-320.png",
+      "manifest": "E-light-320.json",
+      "sha256": "91a3214afe1dd986b52eb064454e993c7c4f9f67e45ff7de12e18425e8e048a4",
+      "fontBodyBytes": 1124800,
+      "fontRequestSpanMs": 153.3,
+      "requests": 21,
+      "lines": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "E-dark-320",
+      "system": "E",
+      "width": 320,
+      "theme": "dark",
+      "png": "E-dark-320.png",
+      "manifest": "E-dark-320.json",
+      "sha256": "e10692ada471eca96db4d4df1f51c310aab51d823dddf6cda20d6d2b5b5ff5cb",
+      "fontBodyBytes": 1124800,
+      "fontRequestSpanMs": 163.9,
+      "requests": 21,
+      "lines": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "E-light-480",
+      "system": "E",
+      "width": 480,
+      "theme": "light",
+      "png": "E-light-480.png",
+      "manifest": "E-light-480.json",
+      "sha256": "124b828eed233607c3e6118c9edb7b0766c4aeaf3917ac53a36dbed293f02869",
+      "fontBodyBytes": 1124800,
+      "fontRequestSpanMs": 150.6,
+      "requests": 21,
+      "lines": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "E-dark-480",
+      "system": "E",
+      "width": 480,
+      "theme": "dark",
+      "png": "E-dark-480.png",
+      "manifest": "E-dark-480.json",
+      "sha256": "af79f04e22a4f97fb841981a743611e762a8f9cb1c4a903d023e1f9421c086a5",
+      "fontBodyBytes": 1124800,
+      "fontRequestSpanMs": 158.1,
+      "requests": 21,
+      "lines": [
+        3,
+        3
+      ]
+    }
+  ]
+}
