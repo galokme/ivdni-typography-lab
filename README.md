@@ -27,7 +27,7 @@ Large CJK font files increase download size. Specimen metrics are illustrative a
 
 Project-owned code: [MIT](LICENSE). Third-party packages and fonts keep their
 original licenses; the root MIT license does not replace them.
-Version 0.1.0 is prepared; publication is blocked until server-side history clearance.
+Version 0.1.0 passed its final release gate; see OPEN_SOURCE_AUDIT.md.
 `private: true` intentionally prevents accidental npm publication.
 
 See [font provenance and local import](FONT_IMPORT.md). 基础字体已重新核验；可选字体通过本地导入，详见该指南。
