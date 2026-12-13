@@ -1,13 +1,14 @@
 {
   "name": "ivdni-typography-selection-lab",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5174",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/copy-notices.mjs",
     "start": "vite preview --host 127.0.0.1 --port 4174",
-    "inspect:fonts": "node scripts/inspect-fonts.mjs"
+    "inspect:fonts": "node scripts/inspect-fonts.mjs",
+    "verify:fonts": "node scripts/verify-fonts.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.5.1",
@@ -22,5 +23,9 @@
     "@types/fontkit": "^2.0.9",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
   }
 }

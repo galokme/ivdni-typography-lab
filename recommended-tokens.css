@@ -1,5 +1,5 @@
 :root {
-  /* Candidate only — do not integrate into Atelier without Owner approval. */
+  /* Comparison candidate; validate in your own application. */
   --typo-ui: 'Instrument Sans Variable', 'Noto Sans SC Variable', sans-serif;
   --typo-prose: 'IBM Plex Serif Phase II', 'Source Han Serif SC Phase II', serif;
   --typo-cjk: 'Source Han Sans SC Phase II', 'Noto Sans SC Variable', sans-serif;

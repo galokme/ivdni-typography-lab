@@ -1,53 +1,33 @@
-# IVDNI Lab — Typography Selection Lab
+# ivdni-typography-lab
 
-Independent local comparison environment for `TYPO-001`. This folder is intentionally separate from `<local-workspace>` and does not modify Atelier.
+[中文](README.zh-CN.md) · [Architecture / 技术架构](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Release notes](RELEASE_NOTES.md) · [Audit](OPEN_SOURCE_AUDIT.md)
 
-## Start
+A standalone React typography comparison lab with six presets, mixed Chinese/Latin specimens, local fonts and reproducible font metrics.
 
-```powershell
-cd <local-workspace>
-npm install
+## Install and run
+
+Requires Node.js 22.12+ and npm; no IVDNI main repository or private services required.
+
+```sh
+git clone https://github.com/galokme/ivdni-typography-lab.git
+cd ivdni-typography-lab
+npm ci
 npm run inspect:fonts
 npm run build
 npm run dev
 ```
 
-Open `http://127.0.0.1:5174`.
+Open http://127.0.0.1:5174/?preset=B for the Editorial preset. Choose presets A–F, change font roles, width and theme; use Inventory to inspect availability. `npm start` serves the built app at http://127.0.0.1:4174. Font metrics are sample coverage, not universal Unicode coverage.
 
-## Scope
+## Scope and limitations
 
-- Six comparable preset systems: Clarity, Editorial, Instrument, Intelligence, Modern, Jade.
-- Independent UI / prose / Chinese / monospace role controls.
-- Font size, weight, line-height, letter-spacing, pane width, and light/dark controls.
-- Actual local `@font-face` loading with `document.fonts.load()` status.
-- Mixed-script Agent specimen covering conversation, streaming-adjacent rows, tool execution, code, numbers, table, and composer.
-- Inventory view that distinguishes locally available files from unprovided candidates.
-- TYPO-002 phase-II candidates: Geist Sans/Serif/Mono, Source Han Sans/Serif SC, IBM Plex Serif, IBM Plex Sans SC, and LXGW WenKai.
-- Machine-readable `font-metrics.json`: file size, family metadata, glyph count, units per em, metrics, variable axes, OpenType features, and sample coverage.
-- Evidence report in `phase2-research.md`, candidate tokens in `recommended-tokens.json` and `recommended-tokens.css`, and actual rendering captures in `screenshots/`.
+Large CJK font files increase download size. Specimen metrics are illustrative and font-metrics.json measures only the documented samples. This lab does not choose a production font system. Font binaries retain OFL-1.1 and their original copyright notices.
 
-## TYPO-002 research
+## License and release status
 
-The research branch compares the candidates under the same Agent/Studio specimen, viewport, palette, and controls. It records measured coverage and binary size rather than inferring support from family names. The added fonts were obtained only from official Vercel, Adobe, IBM, and LXGW upstream locations; the corresponding license files are retained beside the redistributable assets.
+Project-owned code: [MIT](LICENSE). Third-party packages and fonts keep their
+original licenses; the root MIT license does not replace them.
+Version 0.1.0 is prepared; publication is blocked until server-side history clearance.
+`private: true` intentionally prevents accidental npm publication.
 
-Run `npm run inspect:fonts` after changing local font assets. The script regenerates `font-metrics.json` from the binaries in `public/fonts`. The report explicitly calls out the limitations of Latin-first families, static CJK packages, and large regional CJK files.
-
-## Independent reproduction
-
-```powershell
-git clone <private-repository-url>
-cd ivdni-typography-lab
-npm ci
-npm run inspect:fonts
-npm run build
-```
-
-No Atelier or production IVDNI repository is a dependency of this lab. `dist/` is generated and is not required for source reproduction.
-
-## Evidence rules
-
-No unavailable font is represented with a screenshot or a fake local file. Missing candidates remain documented in `font-inventory.md`. License text is preserved next to each copied font family under `public/fonts/<family>/`.
-
-## Owner approval
-
-This lab does not select or integrate a final Atelier font system. It exposes the evidence needed for owner calibration.
+See [font provenance and local import](FONT_IMPORT.md). 基础字体已重新核验；可选字体通过本地导入，详见该指南。

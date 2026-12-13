@@ -1,5 +1,5 @@
 {
-  "status": "candidate-only-owner-approval-required",
+  "status": "comparison-candidate",
   "systems": [
     {"id":"clarity","ui":"Inter Variable","prose":"Source Serif 4 Variable","chinese":"Noto Sans SC Variable","mono":"JetBrains Mono Variable","bodySizePx":16,"weight":450,"lineHeight":1.62,"cjkLineHeight":1.72,"trackingEm":-0.01,"evidence":["stable existing local files","Latin/CJK specimen coverage"]},
     {"id":"expanded-jade","ui":"Instrument Sans Variable","prose":"IBM Plex Serif Phase II","chinese":"Source Han Sans SC Phase II","mono":"JetBrains Mono Variable","bodySizePx":16,"weight":450,"lineHeight":1.66,"cjkLineHeight":1.78,"trackingEm":-0.006,"evidence":["SC sample coverage 100%","calm technical/editorial split","larger CJK package"]},

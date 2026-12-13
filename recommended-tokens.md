@@ -1,6 +1,6 @@
 # Candidate token recommendations
 
-These are calibration-ready candidates, not a final Atelier decision.
+These are comparison candidates, not a production recommendation.
 
 ## A — Clarity
 
@@ -43,4 +43,4 @@ These are calibration-ready candidates, not a final Atelier decision.
 
 ## Integration notes
 
-Load each family’s local `index.css` once before application tokens. Preserve the CJK unicode-range shards so Chinese glyph coverage is not reduced to a Latin-only declaration. Use `font-variant-numeric: tabular-nums` for measurement rows and code. Keep `font-size-adjust: from-font` for mixed-script prose where supported. Do not integrate any candidate into Atelier until Owner approval.
+Load each family’s local `index.css` once before application tokens. Preserve the CJK unicode-range shards so Chinese glyph coverage is not reduced to a Latin-only declaration. Use `font-variant-numeric: tabular-nums` for measurement rows and code. Keep `font-size-adjust: from-font` for mixed-script prose where supported. Validate candidates against your application requirements before integration.
